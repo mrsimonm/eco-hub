@@ -1,9 +1,9 @@
 // Eco Hub offline support: the app and every lecture file keep working without a connection.
 // Bump V when you change this file. Content files (json, md, js, html) are fetched fresh when online,
 // so new lectures show up without touching the service worker; the saved copy is used offline.
-const V = "eco-hub-v24";
+const V = "eco-hub-v25";
 const SHELL = [
-  "./", "./index.html", "./app.js", "./lib/lecture-lib.js", "./lib/path.js", "./lib/cat.js", "./lib/focus.js", "./lib/tickall.js",
+  "./", "./index.html", "./app.js", "./lib/lecture-lib.js", "./lib/path.js", "./lib/cat.js", "./lib/focus.js", "./lib/words.js", "./lib/wordhelp.js", "./lib/tickall.js",
   "./lib/firebase-config.js", "./lib/firebase-sync.js",
   "./courses/eco/course.json", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"
 ];
